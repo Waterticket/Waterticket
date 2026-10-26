@@ -24,11 +24,7 @@ PHP를 중점으로 코딩하며, 서브 언어로는 Python, Java(Spring), Go�
 <!--START_SECTION:waka-->
 
 ```txt
-Python       24 mins               ████████████▓░░░░░░░░░░░░   51.15 %
-JavaScript   12 mins               ██████▓░░░░░░░░░░░░░░░░░░   26.78 %
-Other        8 mins                ████▒░░░░░░░░░░░░░░░░░░░░   17.45 %
-Markdown     1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.33 %
-HTML         1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.30 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
