@@ -19,22 +19,7 @@ PHP를 중점으로 코딩하며, 서브 언어로는 Python, Java(Spring), Go�
  - Portfolio: [포트폴리오](https://me.hoto.dev)
  - Contact: [개발 의뢰](https://potatosoft.kr/cs)
  - Shop: [G-Shop XE/Rhymix 관련 물품 쇼핑몰](https://potatosoft.kr)
- 
- **Wakatime Status :** 
-<!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 
 **School :**
 - 한국디지털미디어고등학교 웹프로그래밍과 18기 졸업
-- 한양대학교 에리카 배터리소재화학공학과 2학년 재학 중
- 
-**Github Status :** 
-
-[![Waterticket's github stats](https://github-readme-stats.vercel.app/api?username=Waterticket&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Waterticket&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+- 한양대학교 에리카 배터리소재화학공학과 3학년 재학 중
